@@ -1,0 +1,9 @@
+{
+  "repo": "dahahe1/papers-please",
+  "tagPrefix": "s",
+  "sources": [ { "github": "dashiellbenton/ports-data", "ref": "ccf4cc894bb479efcfcff214bc865d06560677ac", "dir": "papersplease", "exclude": ["^index[.]html$"] } ],
+  "add": { "index.html": "index.html" },
+  "patch": { "index.html": [ ["<base href=\"https://cdn.jsdelivr.net/gh/dashiellbenton/ports-data@ccf4cc894bb479efcfcff214bc865d06560677ac/papersplease/\">\n", ""] ] },
+  "pages": ["index.html"],
+  "home": ["^game[.]js$"]
+}
